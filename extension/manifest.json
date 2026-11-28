@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Personal Feed — Social Sync",
+  "version": "1.0.0",
+  "description": "Sync top visible posts from your logged-in X, Facebook, or LinkedIn feed directly to your Personal Feed web app.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://localhost:3000/*", "http://127.0.0.1:3000/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Sync to Personal Feed"
+  }
+}

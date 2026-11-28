@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Feed Sync</title>
+    <style>
+      body {
+        width: 300px;
+        margin: 0;
+        padding: 16px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: #f8f7f4;
+        color: #14171a;
+      }
+      h1 {
+        font-size: 15px;
+        margin: 0 0 6px;
+      }
+      p {
+        font-size: 12px;
+        color: #536471;
+        margin: 0 0 12px;
+        line-height: 1.4;
+      }
+      label {
+        display: block;
+        font-size: 11px;
+        font-weight: 600;
+        margin-bottom: 4px;
+        color: #536471;
+      }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 7px 9px;
+        border: 1px solid #d6d3cc;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        font-size: 12px;
+        background: #fff;
+      }
+      button {
+        width: 100%;
+        padding: 10px 12px;
+        border: 0;
+        border-radius: 8px;
+        background: #14171a;
+        color: #fff;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.55;
+        cursor: wait;
+      }
+      #status {
+        margin-top: 10px;
+        font-size: 12px;
+        min-height: 18px;
+      }
+      .ok { color: #0f766e; }
+      .err { color: #b91c1c; }
+    </style>
+  </head>
+  <body>
+    <h1>Personal Feed Sync</h1>
+    <p>Open X, Facebook, or LinkedIn and click below to push the top visible feed posts to your local app.</p>
+
+    <label for="serverUrl">Personal Feed Server URL</label>
+    <input id="serverUrl" type="url" value="http://localhost:3000" />
+
+    <label for="secret">Ingest Secret (optional)</label>
+    <input id="secret" type="password" placeholder="Only needed outside localhost" />
+
+    <button id="syncBtn">Sync Current Tab Feed</button>
+    <div id="status"></div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
